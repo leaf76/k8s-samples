@@ -1,0 +1,4 @@
+Student workshop notes
+Topic: Linux file navigation
+Reminder: read the full error message before changing anything
+Next step: practice cat, grep, and wc on this directory

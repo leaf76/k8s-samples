@@ -1,0 +1,5 @@
+2026-03-20T09:00:00Z INFO Boot sequence started
+2026-03-20T09:00:03Z INFO Student terminal connected
+2026-03-20T09:00:08Z WARN Slow disk response detected
+2026-03-20T09:00:12Z ERROR Missing config file in /app/config.yaml
+2026-03-20T09:00:16Z INFO Retry completed successfully

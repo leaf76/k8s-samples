@@ -1,0 +1,5 @@
+127.0.0.1 localhost
+127.0.1.1 day1-lab-host
+
+# IPv6
+::1 localhost

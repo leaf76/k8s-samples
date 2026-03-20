@@ -1,0 +1,2 @@
+Hello from the Day 1 Linux practice lab.
+Edit this file with nano and confirm the saved content with cat.

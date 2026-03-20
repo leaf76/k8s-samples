@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Supports mirroring any public container image into GHCR.
+
 SOURCE_IMAGE="${SOURCE_IMAGE:-nginx}"
 SOURCE_TAG="${SOURCE_TAG:-alpine}"
 TARGET_IMAGE="${TARGET_IMAGE:-}"

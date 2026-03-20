@@ -1,0 +1,5 @@
+Mar 20 09:00:01 day1-lab-host systemd[1]: Started sample workload.
+Mar 20 09:00:05 day1-lab-host kubelet[441]: Pulled image "nginx:1.27-alpine"
+Mar 20 09:00:09 day1-lab-host kubelet[441]: Created container demo-web
+Mar 20 09:00:13 day1-lab-host kubelet[441]: Started container demo-web
+Mar 20 09:00:17 day1-lab-host sample-app[900]: ERROR Failed to open /app/config.yaml

@@ -1,12 +1,17 @@
-name: Publish Nginx Image to GHCR
+name: Publish Container Image to GHCR
 
 on:
   workflow_dispatch:
     inputs:
-      source_tag:
-        description: Upstream nginx tag to mirror
+      source_image:
+        description: Upstream image name to mirror
         required: true
-        default: alpine
+        default: nginx
+        type: string
+      source_tag:
+        description: Upstream image tag to mirror
+        required: true
+        default: 1.27-alpine
         type: string
       image_name:
         description: Target GHCR image name without owner or tag
@@ -49,19 +54,20 @@ jobs:
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Mirror nginx image into GHCR
+      - name: Mirror container image into GHCR
         env:
-          SOURCE_IMAGE: nginx
+          SOURCE_IMAGE: ${{ inputs.source_image }}
           SOURCE_TAG: ${{ inputs.source_tag }}
           TARGET_IMAGE: ghcr.io/${{ steps.vars.outputs.owner }}/${{ inputs.image_name }}
           TARGET_TAG: ${{ inputs.target_tag }}
           ALIAS_TAG: ${{ inputs.alias_tag }}
           PUSH_IMAGE: "1"
-        run: ./scripts/publish-nginx-to-ghcr.sh
+        run: ./scripts/publish-image-to-ghcr.sh
 
       - name: Write workflow summary
         shell: bash
         env:
+          SOURCE_IMAGE: ${{ inputs.source_image }}
           TARGET_IMAGE: ghcr.io/${{ steps.vars.outputs.owner }}/${{ inputs.image_name }}
           TARGET_TAG: ${{ inputs.target_tag }}
           SOURCE_TAG: ${{ inputs.source_tag }}
@@ -74,6 +80,7 @@ jobs:
           {
             echo "## GHCR image published"
             echo
+            echo "- Source image: \`${SOURCE_IMAGE}:${SOURCE_TAG}\`"
             echo "- Primary tag: \`${TARGET_IMAGE}:${final_tag}\`"
             if [[ -n "${ALIAS_TAG}" ]]; then
               echo "- Alias tag: \`${TARGET_IMAGE}:${ALIAS_TAG}\`"

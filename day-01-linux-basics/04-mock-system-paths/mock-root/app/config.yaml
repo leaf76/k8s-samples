@@ -1,0 +1,4 @@
+app:
+  name: sample-service
+  logLevel: info
+  featureFlag: true

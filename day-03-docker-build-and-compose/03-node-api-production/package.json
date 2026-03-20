@@ -1,0 +1,12 @@
+{
+  "name": "hello-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Day 3 production-oriented Node.js API sample",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

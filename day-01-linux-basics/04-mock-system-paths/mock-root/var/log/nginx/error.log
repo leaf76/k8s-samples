@@ -1,0 +1,2 @@
+2026/03/20 09:00:22 [warn] 18#18: the "user" directive makes sense only if the master process runs with super-user privileges
+2026/03/20 09:00:23 [error] 18#18: *2 open() "/usr/share/nginx/html/admin" failed (2: No such file or directory)

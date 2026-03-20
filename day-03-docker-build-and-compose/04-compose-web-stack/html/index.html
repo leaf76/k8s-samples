@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Compose Web Stack</title>
+  </head>
+  <body>
+    <h1>Compose Web Stack</h1>
+    <p>This page is served by Nginx and proxies API calls to the `api` service.</p>
+    <pre id="health-output">Loading /api/health ...</pre>
+    <script>
+      fetch("/api/health")
+        .then((response) => response.json())
+        .then((payload) => {
+          document.getElementById("health-output").textContent = JSON.stringify(payload, null, 2);
+        })
+        .catch((error) => {
+          document.getElementById("health-output").textContent = error.message;
+        });
+    </script>
+  </body>
+</html>
