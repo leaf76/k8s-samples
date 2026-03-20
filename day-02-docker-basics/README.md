@@ -1,21 +1,32 @@
 # Day 02 Docker Basics
 
-This directory materializes the Day 2 Docker and Nginx labs as repo-backed sample files.
+This day keeps the original hour ordering in `source-reference/` and moves runnable materials into `labs/`.
+
+## Layout
+
+- `source-reference/`: source-faithful notes and block-by-block mappings
+- `labs/`: repo-safe runnable samples linked back to the source blocks
+
+## Source reference
+
+- [README](source-reference/README.md)
+- [source-map](source-reference/source-map.md)
+- [day2-hour1.md](source-reference/day2-hour1.md)
+- [day2-hour2.md](source-reference/day2-hour2.md)
+- [day2-hour3.md](source-reference/day2-hour3.md)
+- [day2-hour4.md](source-reference/day2-hour4.md)
+- [day2-hour5.md](source-reference/day2-hour5.md)
+- [day2-hour6.md](source-reference/day2-hour6.md)
+- [day2-hour7.md](source-reference/day2-hour7.md)
 
 ## Labs
 
-- `01-practice-site-bind-mount`: static HTML content for a basic `-v` bind-mount flow
-- `02-custom-nginx-config`: a website directory plus a custom `default.conf`
-- `03-multi-site-demo`: two independent static sites for multiple-container practice
+- [day2-hour6/01-docker-demo-html](labs/day2-hour6/01-docker-demo-html)
+- [day2-hour6/02-custom-nginx-config](labs/day2-hour6/02-custom-nginx-config)
+- [day2-hour6/03-multi-site-demo](labs/day2-hour6/03-multi-site-demo)
+- [day2-hour7/01-practice-site-bind-mount](labs/day2-hour7/01-practice-site-bind-mount)
 
-## Suggested flow
+## Notes
 
-1. Start with the bind-mount lab and confirm that file changes appear immediately.
-2. Move to the custom-config lab and reload Nginx after editing `default.conf`.
-3. Finish with the multi-site lab to compare two containers on different ports.
-
-## Source mapping
-
-- `01-practice-site-bind-mount` comes from the Day 2 Nginx static content and practice-site examples.
-- `02-custom-nginx-config` comes from the Day 2 `docker cp` plus config-mount walkthrough.
-- `03-multi-site-demo` comes from the Day 2 multi-container Nginx exercise.
+- `source-reference/` preserves the original teaching order.
+- `labs/` may adapt paths or secrets so the materials stay safe inside this repository.

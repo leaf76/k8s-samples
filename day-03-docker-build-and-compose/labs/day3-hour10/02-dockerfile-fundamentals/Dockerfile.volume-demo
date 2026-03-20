@@ -1,0 +1,5 @@
+FROM mysql:8.4
+
+VOLUME /var/lib/mysql
+EXPOSE 3306
+CMD ["mysqld"]
