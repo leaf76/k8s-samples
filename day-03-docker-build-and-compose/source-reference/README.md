@@ -9,6 +9,7 @@
 - `../k8s-course-site/src/slides/docker-day2/content/day3-hour12.md`
 - `../k8s-course-site/src/slides/docker-day2/content/day3-hour13.md`
 - `../k8s-course-site/src/slides/docker-day2/content/day3-hour14.md`
+- `../k8s-course-site/src/slides/docker-day2/content/day3-hour15.md`
 
 ## Block ID scheme
 
@@ -25,4 +26,4 @@
 - [day3-hour12.md](day3-hour12.md)
 - [day3-hour13.md](day3-hour13.md)
 - [day3-hour14.md](day3-hour14.md)
-
+- [day3-hour15.md](day3-hour15.md)

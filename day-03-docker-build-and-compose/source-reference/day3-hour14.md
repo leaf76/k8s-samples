@@ -25,7 +25,7 @@ server {
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
 
 ## D3H14-B02 · 題目
 
@@ -44,7 +44,7 @@ docker compose down
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
 
 ## D3H14-B03 · 練習一：參考答案
 
@@ -88,7 +88,7 @@ volumes:
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
 
 _Security note: credentials in this block were replaced with placeholders for local use._
 
@@ -109,7 +109,7 @@ docker compose down
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
 
 ## D3H14-B05 · 練習二：參考答案
 
@@ -126,7 +126,7 @@ POSTGRES_DB=myapp
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
 
 _Security note: credentials in this block were replaced with placeholders for local use._
 
@@ -145,7 +145,7 @@ POSTGRES_DB=your_database
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
 
 _Security note: credentials in this block were replaced with placeholders for local use._
 
@@ -170,7 +170,7 @@ server {
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
 
 ## D3H14-B08 · 練習二：參考答案
 
@@ -233,7 +233,7 @@ volumes:
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
 
 ## D3H14-B09 · 練習二：參考答案
 
@@ -253,7 +253,7 @@ docker compose down
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
 
 ## D3H14-B10 · 題目
 
@@ -299,7 +299,7 @@ networks:
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
 
 _Security note: credentials in this block were replaced with placeholders for local use._
 
@@ -366,7 +366,7 @@ volumes:
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
 
 ## D3H14-B12 · 練習三：參考答案
 
@@ -383,7 +383,7 @@ MYSQL_DATABASE=myapp
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
 
 _Security note: credentials in this block were replaced with placeholders for local use._
 
@@ -406,5 +406,4 @@ compose.yaml → docker compose up → 多個 Container + Network + Volume
 
 ### Repo-safe mapping
 
-- reference-only
-
+- D3H14_C01: `labs/day3-hour14/01-compose-practice-stack` (Compose practice stack)
