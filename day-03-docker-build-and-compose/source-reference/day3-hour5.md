@@ -1,4 +1,4 @@
-# day3-hour12
+# day3-hour5
 
 Source file: `../k8s-course-site/src/slides/docker-day2/content/day3-hour12.md`
 
@@ -26,7 +26,7 @@ This document preserves the original block order and records how each block maps
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
 
 ## D3H12-B02 · 提示
 
@@ -56,7 +56,7 @@ app.listen(port, () => {
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
 
 ## D3H12-B03 · 練習一：參考答案
 
@@ -77,7 +77,7 @@ CMD ["node", "server.js"]
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
 
 ## D3H12-B04 · 練習一：參考答案
 
@@ -96,7 +96,7 @@ docker rm -f test
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
 
 ## D3H12-B05 · 練習二：參考答案
 
@@ -116,7 +116,7 @@ Dockerfile
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
 
 ## D3H12-B06 · 練習二：參考答案
 
@@ -151,7 +151,7 @@ CMD ["node", "server.js"]
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
 
 ## D3H12-B07 · 練習二：參考答案
 
@@ -171,7 +171,7 @@ docker rm -f test
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
 
 ## D3H12-B08 · 題目
 
@@ -219,7 +219,7 @@ CMD ["node", "server.js"]
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
 
 ## D3H12-B10 · 練習三：參考答案
 
@@ -237,5 +237,5 @@ node_modules
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
 

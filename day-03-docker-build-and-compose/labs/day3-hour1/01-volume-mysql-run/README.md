@@ -12,7 +12,7 @@ Follow the original Day 3 flow with `docker volume create` and `docker run`, the
 2. Export local values before running the commands:
    `export MYSQL_ROOT_PASSWORD=...`
    `export MYSQL_DATABASE=school`
-3. Use the commands from `../../source-reference/day3-hour8.md` with those environment variables.
+3. Use the commands from `../../source-reference/day3-hour1.md` with those environment variables.
 
 ## Differences from source
 

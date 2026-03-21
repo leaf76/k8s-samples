@@ -24,7 +24,7 @@ docker rm -f day3-go-runtime
 
 ## Differences from source
 
-- This sample keeps the lesson focused on the Go multi-stage path instead of duplicating the existing Node production sample from Hour 12.
+- This sample keeps the lesson focused on the Go multi-stage path instead of duplicating the existing Node production sample in `day3-hour5`.
 - Registry publishing and offline export remain reference-only topics in the lesson notes.
 
 ## Key files

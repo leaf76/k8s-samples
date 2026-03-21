@@ -4,7 +4,7 @@ Source blocks: D3H14-B01, D3H14-B02, D3H14-B03, D3H14-B04, D3H14-B05, D3H14-B06,
 
 ## Execution intent
 
-Use one folder for all three Hour 14 exercises: a basic three-service stack, an upgraded `.env` plus healthcheck plus network-isolation stack, and a review-only broken Compose file.
+Use one folder for all three practice exercises from the original Hour 14 lesson: a basic three-service stack, an upgraded `.env` plus healthcheck plus network-isolation stack, and a review-only broken Compose file.
 
 ## Exercise 1
 

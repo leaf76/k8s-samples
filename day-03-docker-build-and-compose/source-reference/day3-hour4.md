@@ -1,4 +1,4 @@
-# day3-hour11
+# day3-hour4
 
 Source file: `../k8s-course-site/src/slides/docker-day2/content/day3-hour11.md`
 
@@ -18,7 +18,7 @@ docker build -t my-app .
 
 ### Repo-safe mapping
 
-- D3H11_C01: `labs/day3-hour11/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
+- D3H11_C01: `labs/day3-hour4/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
 
 ## D3H11-B02 · Build Context 的陷阱
 
@@ -38,7 +38,7 @@ my-project/
 
 ### Repo-safe mapping
 
-- D3H11_C01: `labs/day3-hour11/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
+- D3H11_C01: `labs/day3-hour4/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
 
 ## D3H11-B03 · .dockerignore 語法
 
@@ -74,8 +74,8 @@ build/
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
-- D3H11_C01: `labs/day3-hour11/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H11_C01: `labs/day3-hour4/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
 
 ## D3H11-B04 · 法則一：合併 RUN 指令，減少 Layer
 
@@ -103,7 +103,7 @@ RUN apt-get update && apt-get install -y \
 
 ### Repo-safe mapping
 
-- D3H11_C01: `labs/day3-hour11/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
+- D3H11_C01: `labs/day3-hour4/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
 
 ## D3H11-B05 · 法則二：善用 Build Cache——依賴先裝，程式碼後放
 
@@ -121,8 +121,8 @@ COPY . .           # 程式碼放最後
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
-- D3H11_C01: `labs/day3-hour11/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H11_C01: `labs/day3-hour4/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
 
 ## D3H11-B06 · 法則三：不要用 root 執行——安全性
 
@@ -141,8 +141,8 @@ CMD ["python", "app.py"]
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
-- D3H11_C01: `labs/day3-hour11/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H11_C01: `labs/day3-hour4/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
 
 ## D3H11-B07 · 法則四：清理暫存檔案——在同一個 RUN 裡
 
@@ -166,7 +166,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 ### Repo-safe mapping
 
-- D3H11_C01: `labs/day3-hour11/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
+- D3H11_C01: `labs/day3-hour4/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
 
 ## D3H11-B08 · Multi-stage 語法
 
@@ -187,8 +187,8 @@ COPY --from=builder /path/to/artifact /destination
 
 ### Repo-safe mapping
 
-- D3H12_C01: `labs/day3-hour12/01-node-api-production` (Node production Dockerfile exercise answers)
-- D3H11_C01: `labs/day3-hour11/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
+- D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
+- D3H11_C01: `labs/day3-hour4/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
 
 ## D3H11-B09 · 範例一：Node.js 前端應用
 

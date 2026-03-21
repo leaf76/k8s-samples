@@ -1,4 +1,4 @@
-# day3-hour9
+# day3-hour2
 
 Source file: `../k8s-course-site/src/slides/docker-day2/content/day3-hour9.md`
 
@@ -17,7 +17,7 @@ docker network ls
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B02 · 查看現有網路
 
@@ -35,7 +35,7 @@ f6e5d4c3b2a1   host      host      local
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B03 · Host
 
@@ -89,7 +89,7 @@ docker network create \
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B06 · 實作：容器名稱互連驗證
 
@@ -118,7 +118,7 @@ docker run -it --rm alpine ping -c 3 test-container
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B07 · DNS 原理
 
@@ -134,7 +134,7 @@ docker run -it --rm --network my-network alpine cat /etc/resolv.conf
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B08 · 網路別名（--network-alias）
 
@@ -157,7 +157,7 @@ docker run -d \
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B09 · 網路別名（--network-alias）
 
@@ -177,7 +177,7 @@ docker run -it --rm --network my-network alpine nslookup web
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B10 · 多網路隔離：前端與後端分離
 
@@ -204,7 +204,7 @@ docker run -it --rm --network my-network alpine nslookup web
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B11 · 多網路隔離：前端與後端分離
 
@@ -228,7 +228,7 @@ docker run -d --name nginx --network frontend-net nginx:alpine
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B12 · 多網路隔離：前端與後端分離
 
@@ -246,7 +246,7 @@ docker exec nginx ping -c 2 db     # ❌ 失敗！（不同網路，隔離）
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B13 · 常用指令
 
@@ -269,7 +269,7 @@ docker network disconnect my-network my-container  # 容器離開網路
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B14 · connect / disconnect 實用場景
 
@@ -289,7 +289,7 @@ docker rm -f debug
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B15 · connect / disconnect 實用場景
 
@@ -308,7 +308,7 @@ docker rm -f web-v1
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B16 · prune 清理
 
@@ -385,7 +385,7 @@ docker port web 80
 
 ### Repo-safe mapping
 
-- D3H9_C01: `labs/day3-hour9/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
+- D3H9_C01: `labs/day3-hour2/01-custom-bridge-and-isolation` (Custom bridge networking and isolation)
 
 ## D3H9-B20 · Docker 與防火牆的坑（重要！）
 

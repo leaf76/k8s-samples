@@ -1,4 +1,4 @@
-# day3-hour13
+# day3-hour6
 
 Source file: `../k8s-course-site/src/slides/docker-day2/content/day3-hour13.md`
 
@@ -55,7 +55,7 @@ services:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B04 · 二、compose.yaml 基本結構（10 分鐘）
 
@@ -91,7 +91,7 @@ volumes:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B05 · 二、compose.yaml 基本結構（10 分鐘）
 
@@ -111,7 +111,7 @@ networks:    # 定義自訂網路（可選）
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B06 · 三種設定方式
 
@@ -157,7 +157,7 @@ cp .env.example .env
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B08 · 網路隔離（縱深防禦）
 
@@ -191,7 +191,7 @@ networks:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B09 · 問題：容器啟動 ≠ 服務就緒
 
@@ -208,7 +208,7 @@ networks:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B10 · 正確解法
 
@@ -236,7 +236,7 @@ services:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 _Security note: credentials in this block were replaced with placeholders for local use._
 
@@ -259,7 +259,7 @@ services:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B12 · Build 相關指令
 
@@ -277,7 +277,7 @@ docker compose build api          # 只 build 特定服務
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B13 · 開發模式（Volume 掛載 + hot reload）
 
@@ -297,7 +297,7 @@ services:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B14 · 進階 build 選項
 
@@ -317,7 +317,7 @@ build:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B15 · 七、其他實用設定（5 分鐘）
 
@@ -339,7 +339,7 @@ deploy:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B16 · 七、其他實用設定（5 分鐘）
 
@@ -395,7 +395,7 @@ logging:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B19 · 八、docker compose 常用指令（5 分鐘）
 
@@ -420,7 +420,7 @@ docker compose config             # 驗證並顯示合併後的完整設定
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B20 · 多檔案合併機制
 
@@ -437,7 +437,7 @@ compose.prod.yaml      → 生產環境專用（手動指定）
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B21 · 多檔案合併機制
 
@@ -458,7 +458,7 @@ services:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B22 · 多檔案合併機制
 
@@ -483,7 +483,7 @@ services:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B23 · 多檔案合併機制
 
@@ -510,7 +510,7 @@ services:
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 
 ## D3H13-B24 · 驗證設定
 
@@ -526,5 +526,5 @@ docker compose -f compose.yaml -f compose.prod.yaml config     # 驗證指定組
 
 ### Repo-safe mapping
 
-- D3H13_C01: `labs/day3-hour13/01-compose-web-stack` (Compose multi-service web stack)
+- D3H13_C01: `labs/day3-hour6/01-compose-web-stack` (Compose multi-service web stack)
 

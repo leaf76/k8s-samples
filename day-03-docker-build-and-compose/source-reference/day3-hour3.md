@@ -1,4 +1,4 @@
-# day3-hour10
+# day3-hour3
 
 Source file: `../k8s-course-site/src/slides/docker-day2/content/day3-hour10.md`
 
@@ -36,7 +36,7 @@ CMD ["curl", "--version"]
 
 ### Repo-safe mapping
 
-- D3H10_C01: `labs/day3-hour10/01-first-dockerfile` (First Dockerfile build)
+- D3H10_C01: `labs/day3-hour3/01-first-dockerfile` (First Dockerfile build)
 
 ## D3H10-B03 · docker build 與 Build Context
 
@@ -51,7 +51,7 @@ docker build -t my-curl:v1 .
 
 ### Repo-safe mapping
 
-- D3H10_C01: `labs/day3-hour10/01-first-dockerfile` (First Dockerfile build)
+- D3H10_C01: `labs/day3-hour3/01-first-dockerfile` (First Dockerfile build)
 
 ## D3H10-B04 · 觀察建構輸出（理解 Layer）
 
@@ -69,7 +69,7 @@ Successfully tagged my-curl:v1
 
 ### Repo-safe mapping
 
-- D3H10_C01: `labs/day3-hour10/01-first-dockerfile` (First Dockerfile build)
+- D3H10_C01: `labs/day3-hour3/01-first-dockerfile` (First Dockerfile build)
 
 ## D3H10-B05 · Build Cache 的威力
 
@@ -86,7 +86,7 @@ Step 3/3 : CMD ["curl", "-V"]        → 重新執行（內容改了）
 
 ### Repo-safe mapping
 
-- D3H10_C01: `labs/day3-hour10/01-first-dockerfile` (First Dockerfile build)
+- D3H10_C01: `labs/day3-hour3/01-first-dockerfile` (First Dockerfile build)
 
 ## D3H10-B06 · 3.1 FROM：一切的起點
 
@@ -105,7 +105,7 @@ FROM scratch            # 完全空白（給靜態編譯的二進位檔用）
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B07 · 3.2 RUN：在建構過程中執行命令
 
@@ -124,7 +124,7 @@ RUN apt-get update && apt-get install -y \
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B08 · 3.2 RUN：在建構過程中執行命令
 
@@ -143,7 +143,7 @@ RUN rm -rf /var/lib/apt/lists/*
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B09 · 3.3 COPY vs ADD：複製檔案進 Image
 
@@ -162,7 +162,7 @@ ADD app.tar.gz /app/          # 自動解壓 tar（ADD 獨有）
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B10 · 3.4 WORKDIR：設定工作目錄
 
@@ -179,7 +179,7 @@ COPY . .         # 等同於 COPY . /app/
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B11 · 3.4 WORKDIR：設定工作目錄
 
@@ -200,7 +200,7 @@ RUN pwd          # 輸出 /app
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B12 · 3.5 ENV vs ARG：環境變數 vs 建構參數
 
@@ -219,7 +219,7 @@ FROM python:${PYTHON_VERSION}
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B13 · 3.5 ENV vs ARG：環境變數 vs 建構參數
 
@@ -235,7 +235,7 @@ docker build --build-arg PYTHON_VERSION=3.10 .   # 覆蓋 ARG
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B14 · 3.5 ENV vs ARG：環境變數 vs 建構參數
 
@@ -251,7 +251,7 @@ ENV APP_VERSION=$APP_VERSION
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B15 · 3.6 EXPOSE：宣告埠號
 
@@ -267,7 +267,7 @@ EXPOSE 3000
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B16 · CMD：容器的「預設命令」
 
@@ -283,7 +283,7 @@ CMD ["echo", "Hello World"]
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B17 · CMD：容器的「預設命令」
 
@@ -300,7 +300,7 @@ docker run demo-cmd ls -la           # → 目錄列表（CMD 完全消失）
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B18 · ENTRYPOINT：容器的「主程序」
 
@@ -316,7 +316,7 @@ ENTRYPOINT ["echo", "Hello"]
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B19 · ENTRYPOINT：容器的「主程序」
 
@@ -333,7 +333,7 @@ docker run demo-ep Docker rocks  # → Hello Docker rocks
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B20 · CMD + ENTRYPOINT 搭配使用（最精華！）
 
@@ -349,7 +349,7 @@ CMD ["--port", "8080"]             # 可變的預設參數
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B21 · CMD + ENTRYPOINT 搭配使用（最精華！）
 
@@ -365,7 +365,7 @@ docker run my-app --port 3000      # → python app.py --port 3000
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B22 · Shell Form vs Exec Form（必用 Exec Form！）
 
@@ -403,7 +403,7 @@ CMD ["python", "app.py"]
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B24 · 3.9 VOLUME：在 Dockerfile 中宣告掛載點
 
@@ -418,7 +418,7 @@ VOLUME /var/lib/mysql   # 若用戶不用 -v 掛載，Docker 自動建立匿名 
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B25 · 3.10 HEALTHCHECK：健康檢查
 
@@ -434,7 +434,7 @@ HEALTHCHECK --interval=30s --timeout=3s --retries=3 --start-period=5s \
 
 ### Repo-safe mapping
 
-- D3H10_C02: `labs/day3-hour10/02-dockerfile-fundamentals` (Dockerfile instruction samples)
+- D3H10_C02: `labs/day3-hour3/02-dockerfile-fundamentals` (Dockerfile instruction samples)
 
 ## D3H10-B26 · 專案結構
 
@@ -452,7 +452,7 @@ flask-docker-demo/
 
 ### Repo-safe mapping
 
-- D3H10_C03: `labs/day3-hour10/03-flask-dockerfile-basic` (Flask Dockerfile with cache-friendly ordering)
+- D3H10_C03: `labs/day3-hour3/03-flask-dockerfile-basic` (Flask Dockerfile with cache-friendly ordering)
 
 ## D3H10-B27 · 專案結構
 
@@ -467,7 +467,7 @@ flask==3.0.0
 
 ### Repo-safe mapping
 
-- D3H10_C03: `labs/day3-hour10/03-flask-dockerfile-basic` (Flask Dockerfile with cache-friendly ordering)
+- D3H10_C03: `labs/day3-hour3/03-flask-dockerfile-basic` (Flask Dockerfile with cache-friendly ordering)
 
 ## D3H10-B28 · Dockerfile（含 Cache 最佳化）
 
@@ -498,7 +498,7 @@ CMD ["python", "app.py"]
 
 ### Repo-safe mapping
 
-- D3H10_C03: `labs/day3-hour10/03-flask-dockerfile-basic` (Flask Dockerfile with cache-friendly ordering)
+- D3H10_C03: `labs/day3-hour3/03-flask-dockerfile-basic` (Flask Dockerfile with cache-friendly ordering)
 
 ## D3H10-B29 · 建構與驗證
 
@@ -516,7 +516,7 @@ curl http://localhost:5000
 
 ### Repo-safe mapping
 
-- D3H10_C03: `labs/day3-hour10/03-flask-dockerfile-basic` (Flask Dockerfile with cache-friendly ordering)
+- D3H10_C03: `labs/day3-hour3/03-flask-dockerfile-basic` (Flask Dockerfile with cache-friendly ordering)
 
 ## D3H10-B30 · 體驗 Build Cache 的威力
 
@@ -532,7 +532,7 @@ Step 5:   重新執行（app.py 改了）
 
 ### Repo-safe mapping
 
-- D3H10_C03: `labs/day3-hour10/03-flask-dockerfile-basic` (Flask Dockerfile with cache-friendly ordering)
+- D3H10_C03: `labs/day3-hour3/03-flask-dockerfile-basic` (Flask Dockerfile with cache-friendly ordering)
 
 ## D3H10-B31 · 體驗 Build Cache 的威力
 
@@ -554,5 +554,5 @@ COPY app.py .
 
 ### Repo-safe mapping
 
-- D3H10_C03: `labs/day3-hour10/03-flask-dockerfile-basic` (Flask Dockerfile with cache-friendly ordering)
+- D3H10_C03: `labs/day3-hour3/03-flask-dockerfile-basic` (Flask Dockerfile with cache-friendly ordering)
 
