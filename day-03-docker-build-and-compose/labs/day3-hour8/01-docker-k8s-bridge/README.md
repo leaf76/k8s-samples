@@ -1,5 +1,8 @@
 # Docker to Kubernetes bridge demo
 
+Sample hour: `day3-hour8`
+Course hour: `Hour 15`
+
 Source blocks: D3H15-B02, D3H15-B03, D3H15-B04, D3H15-B05, D3H15-B07, D3H15-B08, D3H15-B12, D3H15-B13, D3H15-B14, D3H15-B16, D3H15-B17, D3H15-B18, D3H15-B20, D3H15-B21
 
 ## Execution intent

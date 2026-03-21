@@ -1,5 +1,8 @@
 # Go multi-stage runtime sample
 
+Sample hour: `day3-hour4`
+Course hour: `Hour 11`
+
 Source blocks: D3H11-B01, D3H11-B02, D3H11-B04, D3H11-B05, D3H11-B06, D3H11-B07, D3H11-B08, D3H11-B10
 
 ## Execution intent

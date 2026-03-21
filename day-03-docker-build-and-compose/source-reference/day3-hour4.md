@@ -4,6 +4,9 @@ Source file: `../k8s-course-site/src/slides/docker-day2/content/day3-hour11.md`
 
 This document preserves the original block order and records how each block maps into repo-safe labs.
 
+Sample hour: `day3-hour4`
+Course hour: `Hour 11`
+
 ## D3H11-B01 · Build Context 的陷阱
 
 - Block type: `command`
@@ -215,7 +218,7 @@ CMD ["nginx", "-g", "daemon off;"]
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H11_C02: `labs/day3-hour4/02-node-frontend-multi-stage` (Node frontend multi-stage sample)
 
 ## D3H11-B10 · 範例二：Go 應用
 
@@ -242,7 +245,7 @@ ENTRYPOINT ["/main"]
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H11_C01: `labs/day3-hour4/01-go-multi-stage-runtime` (Go multi-stage runtime sample)
 
 ## D3H11-B11 · 範例三：Java Spring Boot 應用
 
@@ -272,7 +275,7 @@ ENTRYPOINT ["java", "-XX:+UseContainerSupport", "-XX:MaxRAMPercentage=75.0", "-j
 
 ### Repo-safe mapping
 
-- reference-only
+- D3H11_C03: `labs/day3-hour4/03-java-springboot-multi-stage` (Java Spring Boot multi-stage sample)
 
 ## D3H11-B12 · 進階用法
 

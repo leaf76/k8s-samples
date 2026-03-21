@@ -85,9 +85,9 @@
 | D3H11-B06 | day3-hour11 | 法則三：不要用 root 執行——安全性 | dockerfile | implemented | D3H11_C01 | - |
 | D3H11-B07 | day3-hour11 | 法則四：清理暫存檔案——在同一個 RUN 裡 | dockerfile | implemented | D3H11_C01 | - |
 | D3H11-B08 | day3-hour11 | Multi-stage 語法 | dockerfile | implemented | D3H11_C01 | - |
-| D3H11-B09 | day3-hour11 | 範例一：Node.js 前端應用 | dockerfile | reference-only | - | - |
+| D3H11-B09 | day3-hour11 | 範例一：Node.js 前端應用 | dockerfile | implemented | D3H11_C02 | - |
 | D3H11-B10 | day3-hour11 | 範例二：Go 應用 | dockerfile | implemented | D3H11_C01 | - |
-| D3H11-B11 | day3-hour11 | 範例三：Java Spring Boot 應用 | dockerfile | reference-only | - | - |
+| D3H11-B11 | day3-hour11 | 範例三：Java Spring Boot 應用 | dockerfile | implemented | D3H11_C03 | - |
 | D3H11-B12 | day3-hour11 | 進階用法 | dockerfile | reference-only | - | - |
 | D3H11-B13 | day3-hour11 | 完整流程 | command | reference-only | - | - |
 | D3H11-B14 | day3-hour11 | 離線部署（docker save / docker load） | command | reference-only | - | - |

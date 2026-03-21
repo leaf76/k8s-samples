@@ -1,5 +1,8 @@
 # Compose practice stack
 
+Sample hour: `day3-hour7`
+Course hour: `Hour 14`
+
 Source blocks: D3H14-B01, D3H14-B02, D3H14-B03, D3H14-B04, D3H14-B05, D3H14-B06, D3H14-B07, D3H14-B08, D3H14-B09, D3H14-B10, D3H14-B11, D3H14-B12, D3H14-B13
 
 ## Execution intent

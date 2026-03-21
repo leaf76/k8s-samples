@@ -1,5 +1,8 @@
 # Custom bridge networking and isolation with docker run
 
+Sample hour: `day3-hour2`
+Course hour: `Hour 9`
+
 Source blocks: D3H9-B01, D3H9-B02, D3H9-B05, D3H9-B06, D3H9-B07, D3H9-B08, D3H9-B09, D3H9-B10, D3H9-B11, D3H9-B12, D3H9-B13, D3H9-B14, D3H9-B15, D3H9-B19, D3H9-B23, D3H9-B24, D3H9-B25, D3H9-B26
 
 ## Execution intent

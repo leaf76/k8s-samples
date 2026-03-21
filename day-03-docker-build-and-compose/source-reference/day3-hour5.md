@@ -4,6 +4,17 @@ Source file: `../k8s-course-site/src/slides/docker-day2/content/day3-hour12.md`
 
 This document preserves the original block order and records how each block maps into repo-safe labs.
 
+Sample hour: `day3-hour5`
+Course hour: `Hour 12`
+
+## Schedule-aligned supplements
+
+The following labs align with the Hour 12 expectations in `../k8s-course-site/src/slides/docker-day2/content/course-schedule.md`.
+They are runnable supplements for the schedule, not direct block mappings from `day3-hour12.md`.
+
+- `labs/day3-hour5/02-node-typescript-production` (Node.js + TypeScript production Dockerfile)
+- `labs/day3-hour5/03-springboot-production` (Spring Boot production Dockerfile)
+
 ## D3H12-B01 · 提示
 
 - Block type: `config`
@@ -238,4 +249,3 @@ node_modules
 ### Repo-safe mapping
 
 - D3H12_C01: `labs/day3-hour5/01-node-api-production` (Node production Dockerfile exercise answers)
-

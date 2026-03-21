@@ -1,5 +1,8 @@
 # First Dockerfile build
 
+Sample hour: `day3-hour3`
+Course hour: `Hour 10`
+
 Source blocks: D3H10-B02, D3H10-B03, D3H10-B04, D3H10-B05
 
 ## Execution intent
